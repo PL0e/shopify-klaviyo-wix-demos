@@ -1,0 +1,11 @@
+.env
+**/.env
+__pycache__/
+klaviyo/out/
+klaviyo-api/
+shopify-klaviyo/candidates/
+shopify-klaviyo/images/
+shopify-klaviyo/csv.json
+shopify-klaviyo/preview-real.jpg
+shots/*.png
+shots/*.jpg
